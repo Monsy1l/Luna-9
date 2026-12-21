@@ -1,44 +1,35 @@
-# Луна-9: первая мягкая посадка на Луну
+# Луна-9 · Первая мягкая посадка на Луну
 
-**МАИ · ВАРКТ · М8О-111БВ-26**  
-Команда Null Pointer Exception
+**Null Pointer Exception** · МАИ · М8О-111БВ-26 · ВАРКТ
 
-Цель проекта — исследовать мягкую посадку станции «Луна-9», построить физико-математическую модель спуска и сравнить численный расчёт на Python с экспериментами в Kerbal Space Program (KSP) и историческими данными миссии.
+Как меняются высота и скорость аппарата от начала торможения до касания поверхности? Мы сравниваем расчёт на Python с посадкой на Муну в Kerbal Space Program. Для каждого опыта задаём одинаковые начальные условия в модели и игре. Данные реальной «Луны-9» рассматриваем отдельно с учётом различий Луны и Муны.
 
-## Материалы проекта
+**[Ракета v1.0](https://github.com/Monsy1l/Luna-9/blob/ksp-design/ksp/crafts/Luna9-Final-Mun-Mission-v1.0.craft)** · [Инструкция по сборке и испытаниям](https://github.com/Monsy1l/Luna-9/blob/ksp-design/ksp/crafts/Luna9-Final-Mun-Mission-v1.0.md) · [Проверка связи с KSP](https://github.com/Monsy1l/Luna-9/blob/main/main.py) · [Материалы защиты](https://github.com/Monsy1l/Luna-9/tree/main/docs)
 
-Общая версия проекта хранится в ветке `main`. Промежуточные материалы доступны в рабочих ветках.
+## Где что лежит
 
-| Раздел | Содержание |
+| Раздел | Материалы в общей ветке `main` |
 | --- | --- |
-| [Исторические данные](https://github.com/Monsy1l/Luna-9/tree/main/research) | Источники и параметры реальной миссии |
-| [Физико-математическая модель](https://github.com/Monsy1l/Luna-9/tree/main/math-model) | Уравнения, начальные условия и допущения |
-| [Программная часть](https://github.com/Monsy1l/Luna-9/tree/main/src) · [main.py](main.py) | Численное моделирование и сбор телеметрии через kRPC |
-| [Конструкции KSP](https://github.com/Monsy1l/Luna-9/tree/main/ksp/crafts) · [Сохранения](https://github.com/Monsy1l/Luna-9/tree/main/ksp/saves) | Файлы аппарата и экспериментов |
-| [Экспериментальные данные](https://github.com/Monsy1l/Luna-9/tree/main/data) · [Графики](https://github.com/Monsy1l/Luna-9/tree/main/plots) | Таблицы CSV и сопоставление результатов |
-| [Анализ](https://github.com/Monsy1l/Luna-9/tree/main/analysis) | Расхождения, погрешности и выводы |
-| [Иллюстрации](https://github.com/Monsy1l/Luna-9/tree/main/screenshots) · [Материалы защиты](https://github.com/Monsy1l/Luna-9/tree/main/docs) | Скриншоты, отчёт и презентация |
+| Исследование | [Источники по миссии](https://github.com/Monsy1l/Luna-9/tree/main/research) · [Физико-математическая модель](https://github.com/Monsy1l/Luna-9/tree/main/math-model) |
+| Программа и KSP | [Код Python](https://github.com/Monsy1l/Luna-9/tree/main/src) · [Конструкции](https://github.com/Monsy1l/Luna-9/tree/main/ksp/crafts) · [Сохранения](https://github.com/Monsy1l/Luna-9/tree/main/ksp/saves) |
+| Эксперименты | [Протоколы и CSV](https://github.com/Monsy1l/Luna-9/tree/main/data) · [Графики](https://github.com/Monsy1l/Luna-9/tree/main/plots) · [Кадры полёта](https://github.com/Monsy1l/Luna-9/tree/main/screenshots) |
+| Защита | [Анализ расхождений](https://github.com/Monsy1l/Luna-9/tree/main/analysis) · [Отчёт и презентация](https://github.com/Monsy1l/Luna-9/tree/main/docs) |
 
-## Команда и рабочие ветки
+## Куда загружать файлы
 
-| Участник | Ответственность | Куда загружать результаты |
+Найдите свою строку и нажмите на тип файла. Откроется нужная папка **в вашей рабочей ветке**. Ссылка в среднем столбце ведёт к заданию.
+
+| Участник и ветка | Задача | Папки для загрузки |
 | --- | --- | --- |
-| **Пётр Смолков** — [physics](https://github.com/Monsy1l/Luna-9/tree/physics) | Тимлид, [модель](https://github.com/Monsy1l/Luna-9/issues/1), [анализ и защита](https://github.com/Monsy1l/Luna-9/issues/5) | [Источники](https://github.com/Monsy1l/Luna-9/tree/physics/research), [модель](https://github.com/Monsy1l/Luna-9/tree/physics/math-model), [анализ](https://github.com/Monsy1l/Luna-9/tree/physics/analysis), [отчёт](https://github.com/Monsy1l/Luna-9/tree/physics/docs) |
-| **Дмитрий Козлаков** — [python](https://github.com/Monsy1l/Luna-9/tree/python) | [Численное решение, телеметрия и графики](https://github.com/Monsy1l/Luna-9/issues/2) | [Код](https://github.com/Monsy1l/Luna-9/tree/python/src), [данные](https://github.com/Monsy1l/Luna-9/tree/python/data), [графики](https://github.com/Monsy1l/Luna-9/tree/python/plots) |
-| **Александр Мальцев** — [ksp-design](https://github.com/Monsy1l/Luna-9/tree/ksp-design) | [Конструкция аппарата в KSP](https://github.com/Monsy1l/Luna-9/issues/3) | [Файлы .craft](https://github.com/Monsy1l/Luna-9/tree/ksp-design/ksp/crafts), [иллюстрации](https://github.com/Monsy1l/Luna-9/tree/ksp-design/screenshots) |
-| **Егор Морозов** — [ksp-tests](https://github.com/Monsy1l/Luna-9/tree/ksp-tests) | [Испытания аппарата и протоколы](https://github.com/Monsy1l/Luna-9/issues/4) | [Сохранения](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/ksp/saves), [данные и протоколы](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/data), [скриншоты](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/screenshots) |
+| **Пётр Смолков**<br>[`physics`](https://github.com/Monsy1l/Luna-9/tree/physics) | Тимлид · [модель](https://github.com/Monsy1l/Luna-9/issues/1) и [анализ](https://github.com/Monsy1l/Luna-9/issues/5) | [Источники](https://github.com/Monsy1l/Luna-9/tree/physics/research) · [Уравнения](https://github.com/Monsy1l/Luna-9/tree/physics/math-model) · [Выводы](https://github.com/Monsy1l/Luna-9/tree/physics/analysis) · [Отчёт и презентация](https://github.com/Monsy1l/Luna-9/tree/physics/docs) |
+| **Дмитрий Козлаков**<br>[`python`](https://github.com/Monsy1l/Luna-9/tree/python) | [Python и kRPC](https://github.com/Monsy1l/Luna-9/issues/2) | [Скрипты .py](https://github.com/Monsy1l/Luna-9/tree/python/src) · [Расчёт model.csv](https://github.com/Monsy1l/Luna-9/tree/python/data) · [Графики](https://github.com/Monsy1l/Luna-9/tree/python/plots) |
+| **Александр Мальцев**<br>[`ksp-design`](https://github.com/Monsy1l/Luna-9/tree/ksp-design) | [Конструкция KSP](https://github.com/Monsy1l/Luna-9/issues/3) | [Ракета .craft и описание .md](https://github.com/Monsy1l/Luna-9/tree/ksp-design/ksp/crafts) · [Снимки сборки](https://github.com/Monsy1l/Luna-9/tree/ksp-design/screenshots) |
+| **Егор Морозов**<br>[`ksp-tests`](https://github.com/Monsy1l/Luna-9/tree/ksp-tests) | [Испытания KSP](https://github.com/Monsy1l/Luna-9/issues/4) | [Сохранения .sfs](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/ksp/saves) · [Телеметрия ksp.csv и протокол](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/data) · [Кадры полёта](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/screenshots) |
 
-## Методика исследования
+1. В выбранной папке проверьте ветку и нажмите **Add file → Upload files**. Перетащите файлы или папку опыта целиком.
+2. Опишите изменение и нажмите **Commit changes**. Проверьте, что сохранили файлы в своей ветке.
+3. Когда материал готов к проверке, [создайте Pull Request](https://github.com/Monsy1l/Luna-9/compare). Выберите `base: main` и свою ветку в `compare`. Укажите номер задачи и способ проверки.
 
-1. Восстановить параметры и этапы посадки «Луны-9» по историческим источникам.
-2. Составить уравнения движения и решить их численно на Python.
-3. Провести серию посадок на Муну в KSP с записью начальных условий и телеметрии.
-4. Сравнить расчёт и симуляцию при одинаковых условиях по высоте, вертикальной скорости, времени снижения и скорости касания. Оценить различия с историческими данными с учётом физических различий Луны и Муны.
+**Один опыт — один номер.** Например, в `data/run-001/` Егор добавляет `ksp.csv` и протокол `README.md`. После объединения с `main` Дмитрий обновляет свою ветку и добавляет туда же `model.csv`. Пётр использует этот номер в анализе.
 
-## Как загрузить свою работу
-
-1. Откройте свою ветку по ссылке в таблице и обновите её из `main` перед началом работы.
-2. Перейдите в нужную папку и нажмите **Add file → Upload files**. Укажите понятное сообщение коммита.
-3. Откройте [Pull Request](https://github.com/Monsy1l/Luna-9/compare) в `main`, кратко опишите результат и способ его проверки. После проверки тимлидом изменения попадут в общую версию.
-
-[Задачи проекта](https://github.com/Monsy1l/Luna-9/issues) · [Правила работы и формат телеметрии](CONTRIBUTING.md) · [История изменений](https://github.com/Monsy1l/Luna-9/commits/main/)
+[Как запустить проверку и оформить опыт](https://github.com/Monsy1l/Luna-9/blob/main/CONTRIBUTING.md) · [Задачи команды](https://github.com/Monsy1l/Luna-9/issues) · [Изменения на проверке](https://github.com/Monsy1l/Luna-9/pulls)
