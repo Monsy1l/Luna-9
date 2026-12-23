@@ -1,0 +1,50 @@
+{
+  "label": "run-006",
+  "threshold": 2500,
+  "wall": "2026-12-23 15:58:50",
+  "sha256": "3efe4263c48372f337ce93160aa4a2da521aa24ab72fa50b7b8723fc01091615",
+  "phase": "contact",
+  "shots": [
+    "ready",
+    "start",
+    "brake",
+    "contact",
+    "end",
+    "interrupted"
+  ],
+  "warnings": [],
+  "saves": {},
+  "armed_ut": 23095.113359382336,
+  "h_armed": 4897.134255746438,
+  "parts_begin": 16,
+  "gear": true,
+  "gimbal": true,
+  "site_start": [
+    -1.9397216694278234,
+    101.09678759088033
+  ],
+  "start_ut": 23103.95335938253,
+  "angle": 0.5000685453414917,
+  "asl": 6289.042037021049,
+  "terrain": 3791.845250799437,
+  "speed": 277.945164966665,
+  "last": 15.22000000033222,
+  "contact": 15.22000000033222,
+  "h_contact": 2.490159718639916,
+  "final": "sub_orbital",
+  "coords_end": [
+    -1.934109849516575,
+    101.0947440638683
+  ],
+  "height_end": 44.57613793842029,
+  "parts": 15,
+  "failure": "RuntimeError('not settled after contact')",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 35.08,
+    "codec": "libx264",
+    "wall_s": 35.73
+  }
+}
