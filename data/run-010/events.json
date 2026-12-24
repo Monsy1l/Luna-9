@@ -1,0 +1,66 @@
+{
+  "label": "run-010",
+  "threshold": 3000,
+  "wall": "2026-12-23 22:24:51",
+  "sha256": "a94d4c50410407d16a94e97f531edf4e79b9d4174c9b9f0435c311fed5422e57",
+  "phase": "landed",
+  "shots": [
+    "ready",
+    "start",
+    "brake",
+    "approach",
+    "contact",
+    "end"
+  ],
+  "warnings": [],
+  "saves": {
+    "landed": "Lcc707e0f03landed"
+  },
+  "nozzles": 3,
+  "R": 200000.0,
+  "mu": 65138397520.78069,
+  "Omega": 4.5207853300062813e-05,
+  "Isp": 350.0,
+  "m_min": 3619.999725341797,
+  "fuel_assumption": "all remaining LF/Ox accessible",
+  "armed_ut": 23321.33725830805,
+  "h_armed": 4888.298785538267,
+  "parts_begin": 16,
+  "gear": true,
+  "gimbal": true,
+  "site_start": [
+    -1.5949279753134842,
+    63.35208084623271
+  ],
+  "command_ut": 23328.397258308203,
+  "command_height": 2991.4897055031324,
+  "w0": 2.1908081434098357,
+  "north0": 0.11769300446960251,
+  "z": 3495.9987558346475,
+  "start_ut": 23328.397258308203,
+  "angle": 4.136448383331299,
+  "asl": 6487.48846133778,
+  "terrain": 3501.47403425409,
+  "speed": 273.81205038171976,
+  "last": 34.78000000075917,
+  "t_limit": 34.78000000075917,
+  "contact": 34.78000000075917,
+  "h_contact": 2.677628181379987,
+  "ell": 2.677628181379987,
+  "ell_source": "first LANDED poll",
+  "final": "landed",
+  "coords_end": [
+    -1.5950528266778887,
+    63.35837059034176
+  ],
+  "height_end": 2.3727419594943058,
+  "parts": 16,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 54.73,
+    "codec": "libx264",
+    "wall_s": 54.81
+  }
+}
