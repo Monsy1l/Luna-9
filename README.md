@@ -1,35 +1,44 @@
-# Луна-9 · Первая мягкая посадка на Луну
+# Луна-9. Первая мягкая посадка на Луну
 
-**Null Pointer Exception** · МАИ · М8О-111БВ-26 · ВАРКТ
+МАИ · ВАРКТ · М8О-111БВ-26 · Null Pointer Exception
 
-Как меняются высота и скорость аппарата от начала торможения до касания поверхности? Мы сравниваем расчёт на Python с посадкой на Муну в Kerbal Space Program. Для каждого опыта задаём одинаковые начальные условия в модели и игре. Данные реальной «Луны-9» рассматриваем отдельно с учётом различий Луны и Муны.
+[Отчёт, PDF](docs/report.pdf) · [Презентация, PDF](docs/Luna9-Defense.pdf) · [Анализ результатов](analysis/) · [Видео полёта и трёх опытов](https://github.com/Monsy1l/Luna-9/releases/tag/luna9-009-011)
 
-**[Ракета v1.0](https://github.com/Monsy1l/Luna-9/blob/ksp-design/ksp/crafts/Luna9-Final-Mun-Mission-v1.0.craft)** · [Инструкция по сборке и испытаниям](https://github.com/Monsy1l/Luna-9/blob/ksp-design/ksp/crafts/Luna9-Final-Mun-Mission-v1.0.md) · [Проверка связи с KSP](https://github.com/Monsy1l/Luna-9/blob/main/main.py) · [Материалы защиты](https://github.com/Monsy1l/Luna-9/tree/main/docs)
+Исследовали, как высота начала торможения влияет на исход посадки на Муну в Kerbal Space Program. Затем по записанной тяге рассчитали движение на Python и сравнили его с телеметрией. Все три опыта начинаются с копий одного сохранения. Время в таблице отсчитывается от первого замера ненулевой тяги.
 
-## Где что лежит
+| Протокол и данные | Порог | Результат KSP | Длительность записи | Среднее абсолютное отклонение высоты |
+|---|---:|---|---:|---:|
+| [009](data/run-009/) | 2500 м | Авария | 15,68 с | 1,43 м |
+| [010](data/run-010/) | 3000 м | Мягкая посадка | 34,78 с | 1,76 м |
+| [011](data/run-011/) | 3500 м | Мягкая посадка | 41,30 с | 8,33 м |
 
-| Раздел | Материалы в общей ветке `main` |
-| --- | --- |
-| Исследование | [Источники по миссии](https://github.com/Monsy1l/Luna-9/tree/main/research) · [Физико-математическая модель](https://github.com/Monsy1l/Luna-9/tree/main/math-model) |
-| Программа и KSP | [Код Python](https://github.com/Monsy1l/Luna-9/tree/main/src) · [Конструкции](https://github.com/Monsy1l/Luna-9/tree/main/ksp/crafts) · [Сохранения](https://github.com/Monsy1l/Luna-9/tree/main/ksp/saves) |
-| Эксперименты | [Протоколы и CSV](https://github.com/Monsy1l/Luna-9/tree/main/data) · [Графики](https://github.com/Monsy1l/Luna-9/tree/main/plots) · [Кадры полёта](https://github.com/Monsy1l/Luna-9/tree/main/screenshots) |
-| Защита | [Анализ расхождений](https://github.com/Monsy1l/Luna-9/tree/main/analysis) · [Отчёт и презентация](https://github.com/Monsy1l/Luna-9/tree/main/docs) |
+**Вывод.** В опыте 010 аппарат сел с близкой к 011 вертикальной скоростью и сэкономил 17,61 кг топлива на участке торможения. Для определения минимального безопасного порога нужны дополнительные испытания. Время удара в 009 неизвестно. Историческую миссию и эксперимент на Муне рассматриваем отдельно.
 
-## Куда загружать файлы
+## Материалы проекта
 
-Найдите свою строку и нажмите на тип файла. Откроется нужная папка **в вашей рабочей ветке**. Ссылка в среднем столбце ведёт к заданию.
+| Раздел | Что посмотреть |
+|---|---|
+| История миссии | [Хронология](research/) · [Параметры Луны и Муны](research/parameters.md) · [Источники](research/sources.md) |
+| Математическая модель | [Уравнения и допущения](math-model/) · [Правая часть системы](src/model.py) · [Метод RK4](src/solver.py) |
+| Испытания | [Условия и результаты](docs/KSP-009-011.md) · [Mun Explorer v4.0](ksp/crafts/) · [Сохранения](ksp/saves/) · [Кадры](screenshots/) |
+| Расчёт | [Код и запуск](src/) · [Сводная таблица](data/summary-009-011.csv) · [12 графиков](plots/) |
+| Сравнение | [Разбор расхождений](analysis/) · [Показатели по CSV](analysis/metrics.csv) · [Материалы защиты](docs/) |
 
-| Участник и ветка | Задача | Папки для загрузки |
-| --- | --- | --- |
-| **Пётр Смолков**<br>[`physics`](https://github.com/Monsy1l/Luna-9/tree/physics) | Тимлид · [модель](https://github.com/Monsy1l/Luna-9/issues/1) и [анализ](https://github.com/Monsy1l/Luna-9/issues/5) | [Источники](https://github.com/Monsy1l/Luna-9/tree/physics/research) · [Уравнения](https://github.com/Monsy1l/Luna-9/tree/physics/math-model) · [Выводы](https://github.com/Monsy1l/Luna-9/tree/physics/analysis) · [Отчёт и презентация](https://github.com/Monsy1l/Luna-9/tree/physics/docs) |
-| **Дмитрий Козлаков**<br>[`python`](https://github.com/Monsy1l/Luna-9/tree/python) | [Python и kRPC](https://github.com/Monsy1l/Luna-9/issues/2) | [Скрипты .py](https://github.com/Monsy1l/Luna-9/tree/python/src) · [Расчёт model.csv](https://github.com/Monsy1l/Luna-9/tree/python/data) · [Графики](https://github.com/Monsy1l/Luna-9/tree/python/plots) |
-| **Александр Мальцев**<br>[`ksp-design`](https://github.com/Monsy1l/Luna-9/tree/ksp-design) | [Конструкция KSP](https://github.com/Monsy1l/Luna-9/issues/3) | [Ракета .craft и описание .md](https://github.com/Monsy1l/Luna-9/tree/ksp-design/ksp/crafts) · [Снимки сборки](https://github.com/Monsy1l/Luna-9/tree/ksp-design/screenshots) |
-| **Егор Морозов**<br>[`ksp-tests`](https://github.com/Monsy1l/Luna-9/tree/ksp-tests) | [Испытания KSP](https://github.com/Monsy1l/Luna-9/issues/4) | [Сохранения .sfs](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/ksp/saves) · [Телеметрия ksp.csv и протокол](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/data) · [Кадры полёта](https://github.com/Monsy1l/Luna-9/tree/ksp-tests/screenshots) |
+## Как проверить результат без игры
 
-1. В выбранной папке проверьте ветку и нажмите **Add file → Upload files**. Перетащите файлы или папку опыта целиком.
-2. Опишите изменение и нажмите **Commit changes**. Проверьте, что сохранили файлы в своей ветке.
-3. Когда материал готов к проверке, [создайте Pull Request](https://github.com/Monsy1l/Luna-9/compare). Выберите `base: main` и свою ветку в `compare`. Укажите номер задачи и способ проверки.
+Скачайте ветку main через **Code → Download ZIP**, распакуйте архив и выполните из его корня команду ниже. На Windows можно заменить python3 на py.
 
-**Один опыт — один номер.** Например, в `data/run-001/` Егор добавляет `ksp.csv` и протокол `README.md`. После объединения с `main` Дмитрий обновляет свою ветку и добавляет туда же `model.csv`. Пётр использует этот номер в анализе.
+```sh
+python3 analysis/metrics.py
+```
 
-[Как запустить проверку и оформить опыт](https://github.com/Monsy1l/Luna-9/blob/main/CONTRIBUTING.md) · [Задачи команды](https://github.com/Monsy1l/Luna-9/issues) · [Изменения на проверке](https://github.com/Monsy1l/Luna-9/pulls)
+Скрипт использует только стандартную библиотеку Python. Сравните вывод с [metrics.csv](analysis/metrics.csv). Для повторного расчёта траекторий и построения графиков следуйте [инструкции](src/README.md). Корневой main.py нужен только для проверки связи с игрой. [Как воспроизвести опыты в KSP](ksp/saves/REPLAY-009-011.md).
+
+## Команда
+
+| Участник | Раздел |
+|---|---|
+| Пётр Смолков | Координация, история миссии, математическая модель, анализ и материалы защиты |
+| Дмитрий Козлаков | Реализация на Python, kRPC, расчёт траекторий и графики |
+| Александр Мальцев | Конструкция аппарата в KSP |
+| Егор Морозов | Испытания, протоколы, телеметрия и записи полётов |
